@@ -65,10 +65,10 @@
     "uuid": "8.3.2"
   },
   "dependencies": {
-    "@cosmjs/stargate": "^0.27.1",
-    "@cosmjs/tendermint-rpc": "^0.27.1",
-    "hardhat-deploy": "^0.10.5",
+    "@cosmjs/stargate": "^0.33.1",
+    "@cosmjs/tendermint-rpc": "^0.33.1",
+    "hardhat-deploy": "^0.11.5",
     "pkg": "^5.5.2",
-    "ts-proto": "^1.106.1"
+    "ts-proto": "^1.153.1"
   }
 }
