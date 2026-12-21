@@ -14,7 +14,7 @@
   "author": "Jehan Tremback",
   "license": "None",
   "devDependencies": {
-    "@commitlint/cli": "^17.6.1",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^15.0.0",
     "@ethersproject/abstract-signer": "^5.0.6",
     "@ethersproject/bignumber": "^5.0.8",
